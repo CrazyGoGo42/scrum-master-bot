@@ -21,7 +21,7 @@ export function botInfoPageText(): string {
     '',
     '## Die wichtigsten Befehle',
     '- **/daily** · Daily ausfüllen oder für heute abmelden',
-    '- **/daily-bearbeiten** · heutiges Daily korrigieren',
+    '- **/daily-bearbeiten** · heutiges Daily korrigieren (Admins: jedes Daily des Teams, Person und Tag wählen)',
     '- **/arbeitszeit woche** · deine Stunden der Woche: Start, Ende, Pause, Summe',
     '- **Arbeitszeiten korrigieren** (Button im Zeiterfassungs-Channel) · Tag wählen und Zeit, Pause oder Unterbrechungen ändern, auch für vergessene Tage',
     '- **/blocker offen** · offene Blocker mit ihrer ID ansehen',

@@ -25,6 +25,11 @@ export const config = {
   timezone: process.env.TIMEZONE || 'Europe/Berlin',
   trackingStartDate: process.env.TRACKING_START_DATE || '2026-09-28',
   pushReminderAfterHours: numberValue('PUSH_REMINDER_AFTER_HOURS', 6),
+  // Admins dürfen jedes Daily des Teams korrigieren (/daily-bearbeiten mit Personen- und Tagesauswahl).
+  admins: (process.env.ADMIN_DISCORD_IDS || '356504850663604225,662628109773701130')
+    .split(',')
+    .map((id) => id.trim())
+    .filter(Boolean),
   cron: {
     dailyOpen: process.env.DAILY_OPEN_CRON || '0 9 * * 1-5',
     dailyReminder: process.env.DAILY_REMINDER_CRON || '0 15 * * 1-5',

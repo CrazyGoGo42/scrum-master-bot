@@ -196,7 +196,7 @@ Buttons und Modals prüfen die User-ID ebenfalls erneut.
 Die vollständige, sortierte Übersicht für das Team steht auf der Info-Seite (`src/bot-info.ts`, veröffentlicht mit `/info`).
 
 - `/daily` – Daily oder Abmeldung für den Arbeitstag starten
-- `/daily-bearbeiten` – heutiges Daily korrigieren
+- `/daily-bearbeiten` – heutiges Daily korrigieren; Admins (`ADMIN_DISCORD_IDS`) wählen Person und Tag und korrigieren jedes Daily ohne Vermerk
 - `/arbeitszeit woche` – eigene Wochenstunden ansehen; Zeiten korrigieren oder nachtragen über den Button **Arbeitszeiten korrigieren** (Start/Pause/Stop/Ende per Buttons im Zeiterfassungs-Channel; Stop unterbricht den Tag, ein erneuter Start macht weiter, die Zeit dazwischen zählt nicht)
 - `/blocker add` / `offen` / `bearbeiten` / `lösen` – Blocker verwalten
 - `/entscheidung add` / `liste` / `löschen` – Projektentscheidungen dokumentieren oder entfernen
